@@ -18,7 +18,7 @@ namespace evorp
                 Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
                 if (!accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Helper) || !accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Moder) || !accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
                 {
-                    player.SendNotification("~r~Вы лох");
+                    player.SendNotification("~r~У вас нет прав");
                     return;
                 }
                 if (player == null || !Accounts.IsPlayerLoggedIn(player))
@@ -51,7 +51,7 @@ namespace evorp
                 Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
                 if (!accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Helper) || !accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Moder) || !accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
                 {
-                    player.SendNotification("~r~Вы лох");
+                    player.SendNotification("~r~У вас нет прав");
                     return;
                 }
                 string[] kickArgs = argstring.Split(' ', 2);
@@ -95,7 +95,7 @@ namespace evorp
                 Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
                 if (!accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Helper) || !accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Moder) || !accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
                 {
-                    player.SendNotification("~r~Вы лох");
+                    player.SendNotification("~r~У вас нет прав");
                     return;
                 }
                 if(player == null || !Accounts.IsPlayerLoggedIn(player))
@@ -119,7 +119,7 @@ namespace evorp
                 Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
                 if (!accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Moder) || !accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
                 {
-                    player.SendNotification("~r~Вы лох");
+                    player.SendNotification("~r~У вас нет прав");
                     return;
                 }
                 if (player == null || !Accounts.IsPlayerLoggedIn(player))
@@ -144,7 +144,7 @@ namespace evorp
                 Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
                 if (!accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Moder) || !accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
                 {
-                    player.SendNotification("~r~Вы лох");
+                    player.SendNotification("~r~У вас нет прав");
                     return;
                 }
                 if (player == null || !Accounts.IsPlayerLoggedIn(player))
@@ -171,7 +171,7 @@ namespace evorp
                 Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
                 if (!accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Moder) || !accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
                 {
-                    player.SendNotification("~r~Вы лох");
+                    player.SendNotification("~r~У вас нет прав");
                     return;
                 }
                 Player target = Utils.GetPlayerObject(id);
@@ -201,7 +201,7 @@ namespace evorp
                 Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
                 if (!accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
                 {
-                    player.SendNotification("~r~Вы лох");
+                    player.SendNotification("~r~У вас нет прав");
                     return;
                 }
                 if (player == null || !Accounts.IsPlayerLoggedIn(player))
@@ -263,7 +263,7 @@ namespace evorp
             Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
             if (!accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
             {
-                player.SendNotification("~r~Вы лох");
+                player.SendNotification("~r~У вас нет прав");
                 return;
             }
             if (player == null || !Accounts.IsPlayerLoggedIn(player))
@@ -282,7 +282,7 @@ namespace evorp
                 Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
                 if (!accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
                 {
-                    player.SendNotification("~r~Вы лох");
+                    player.SendNotification("~r~У вас нет прав");
                     return;
                 }
                 if (player == null || !Accounts.IsPlayerLoggedIn(player))
@@ -318,7 +318,7 @@ namespace evorp
                 Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
                 if (!accounts.IsPlayerHasAdminLevel((int)Accounts. AdminsRanks.Moder) || !accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
                 {
-                    player.SendNotification("~r~Вы лох");
+                    player.SendNotification("~r~У вас нет прав");
                     return;
                 }
                 Player target = Utils.GetPlayerObject(id);
@@ -338,7 +338,7 @@ namespace evorp
                 Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
                 if (!accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Moder) || !accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
                 {
-                    player.SendNotification("~r~Вы лох");
+                    player.SendNotification("~r~У вас нет прав");
                     return;
                 }
                 if(player.IsInVehicle)
@@ -361,7 +361,7 @@ namespace evorp
                 Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
                 if (!accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Moder) || !accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
                 {
-                    player.SendNotification("~r~Вы лох");
+                    player.SendNotification("~r~У вас нет прав");
                     return;
                 }
                 if(player.IsInVehicle)
@@ -382,7 +382,7 @@ namespace evorp
                 Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
                 if (!accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Moder) || !accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
                 {
-                    player.SendNotification("~r~Вы лох");
+                    player.SendNotification("~r~У вас нет прав");
                     return;
                 }
 
@@ -403,7 +403,7 @@ namespace evorp
                 Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
                 if (!accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Moder) || !accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
                 {
-                    player.SendNotification("~r~Вы лох");
+                    player.SendNotification("~r~У вас нет прав");
                     return;
                 }
                 int day = DateTime.Now.Day;
@@ -427,7 +427,7 @@ namespace evorp
                 Accounts accounts = player.GetData<Accounts>(Accounts._accountKey);
                 if (!accounts.IsPlayerHasAdminLevel((int)Accounts.AdminsRanks.Admin))
                 {
-                    player.SendNotification("~r~Вы лох");
+                    player.SendNotification("~r~У вас нет прав");
                     return;
                 }
                 House house = House.holeHouseInReichweite(player);
